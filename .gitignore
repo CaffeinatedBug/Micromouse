@@ -1,0 +1,33 @@
+# KiCad Backup & Autosave Files
+*.bak
+*.bck
+*~
+*-bak
+*.kicad_pcb-bak
+*.sch-bak
+_autosave-*
+*.tmp
+
+# KiCad Lock Files
+*.lck
+
+# KiCad Local Settings
+fp-info-cache
+*.kicad_prl
+
+# Build / Output (keep fabrication/ tracked)
+# _build/
+
+# OS Files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archives (generated zips for fab upload)
+*.zip
